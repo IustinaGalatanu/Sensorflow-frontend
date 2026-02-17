@@ -1,0 +1,18 @@
+*{
+    color: brown;
+    
+}
+
+.sensor-detail{
+    display: flex;
+    flex-direction: column;
+    background-color: rgb(180, 229, 213);
+    border-radius: 10px;
+    margin: 10px auto;
+    padding: 10px 10px;
+    text-align: center;
+    font-size: 20px;
+}
+.sensor-detail:hover{
+    background-color: rgb(127, 219, 189);
+}
